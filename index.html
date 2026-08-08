@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Blogging Platform</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>📝 My Blogging Platform</h1>
+        <span>Create • Edit • Publish</span>
+    </header>
+
+    <main class="container">
+
+        <div id="message" class="message"></div>
+
+        <!-- Create/Edit Section -->
+        <section class="top-section">
+
+            <div class="card">
+                <h2 id="formTitle">Create Post</h2>
+
+                <form id="postForm">
+
+                    <input
+                        type="text"
+                        id="title"
+                        placeholder="Enter post title"
+                        required
+                    >
+
+                    <textarea
+                        id="content"
+                        placeholder="Write your blog post..."
+                        required
+                    ></textarea>
+
+                    <button
+                        type="submit"
+                        class="publish-btn"
+                        id="submitBtn"
+                    >
+                        Publish Post
+                    </button>
+
+                    <button
+                        type="button"
+                        class="cancel-btn"
+                        id="cancelBtn"
+                    >
+                        Cancel Edit
+                    </button>
+
+                </form>
+            </div>
+
+            <!-- About Section -->
+            <div class="card">
+                <h2>Welcome to My Blog</h2>
+
+                <p>
+                    Share your thoughts, ideas, stories, and experiences
+                    with the world. Create a new post using the form and
+                    publish it instantly.
+                </p>
+
+                <br>
+
+                <p>
+                    Your blog posts are automatically saved in your browser,
+                    allowing you to edit or delete them whenever you want.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- Search -->
+        <div class="search-box">
+            <input
+                type="text"
+                id="search"
+                placeholder="🔍 Search blog posts..."
+            >
+        </div>
+
+        <!-- Blog Posts -->
+        <section id="postsContainer"></section>
+
+    </main>
+
+    <footer>
+        <p>
+            © 2026 My Blogging Platform |
+            Built with HTML, CSS & JavaScript
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
